@@ -1,0 +1,32 @@
+{
+  "realm": "nulltype",
+  "enabled": true,
+  "clients": [
+    {
+      "clientId": "nulltype-mobile",
+      "enabled": true,
+      "publicClient": true,
+      "redirectUris": ["nulltype://callback"],
+      "webOrigins": ["*"]
+    }
+  ],
+  "components": {
+    "org.keycloak.storage.UserStorageProvider": [
+      {
+        "name": "ldap",
+        "providerId": "ldap",
+        "config": {
+          "editMode": ["WRITABLE"],
+          "enabled": ["true"],
+          "connectionUrl": ["ldap://openldap:389"],
+          "usersDn": ["ou=users,dc=nulltype,dc=local"],
+          "bindDn": ["cn=admin,dc=nulltype,dc=local"],
+          "bindCredential": ["adminpassword"],
+          "usernameLDAPAttribute": ["uid"],
+          "uuidLDAPAttribute": ["entryUUID"],
+          "userObjectClasses": ["inetOrgPerson", "organizationalPerson"]
+        }
+      }
+    ]
+  }
+}

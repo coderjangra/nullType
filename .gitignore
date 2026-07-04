@@ -47,3 +47,32 @@ Thumbs.db
 .claude/settings.local.json
 .nx/polygraph
 .nx/self-healing
+
+# Security & Secrets (Zero-Trust Protection - No PII / Keystores / Keys)
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+*.cert
+*.p12
+credentials.json
+secrets.json
+token.json
+*.log
+
+# Android & Mobile Build Artifacts
+*.apk
+*.aab
+/apps/mobile/android/.gradle/
+/apps/mobile/android/app/build/
+/apps/mobile/android/build/
+/apps/mobile/ios/Pods/
+/apps/mobile/ios/build/
+
+# Python & Backend API
+__pycache__/
+*.pyc
+venv/
+.venv/

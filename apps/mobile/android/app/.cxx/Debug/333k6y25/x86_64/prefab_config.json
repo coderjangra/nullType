@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "prefabPath": "C:\\Users\\chira\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.1.0\\aa32fec809c44fa531f01dcfb739b5b3304d3050\\cli-2.1.0-all.jar",
+  "packages": [
+    "C:\\Users\\chira\\.gradle\\caches\\8.8\\transforms\\d9aeca92c63e7c0522521a204692a592\\transformed\\react-android-0.75.2-debug\\prefab",
+    "C:\\Users\\chira\\.gradle\\caches\\8.8\\transforms\\2cfa0e7568cc1ff6fff6e39c56ea7b49\\transformed\\hermes-android-0.75.2-debug\\prefab",
+    "C:\\Users\\chira\\.gradle\\caches\\8.8\\transforms\\1e3d6ce63de800e0069f20eb775fdf87\\transformed\\fbjni-0.6.0\\prefab"
+  ]
+}

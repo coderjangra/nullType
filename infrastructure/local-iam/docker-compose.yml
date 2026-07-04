@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  openldap:
+    image: osixia/openldap:1.5.0
+    container_name: nulltype-openldap
+    environment:
+      LDAP_ORGANISATION: "nullType"
+      LDAP_DOMAIN: "nulltype.local"
+      LDAP_ADMIN_PASSWORD: "adminpassword"
+    ports:
+      - "389:389"
+      - "636:636"
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:22.0.1
+    container_name: nulltype-keycloak
+    environment:
+      KC_DB: dev-file
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+      KC_FEATURES: token-exchange,admin-fine-grained-authz
+    command: start-dev --import-realm
+    volumes:
+      - ./realms:/opt/keycloak/data/import
+    ports:
+      - "8080:8080"
+    depends_on:
+      - openldap
